@@ -2,8 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="CampusSwap: buy, sell, and swap pre-loved items with fellow students.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CampusSwap | NU Marketplace</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,22 +12,23 @@
 
 <body>
 
-    <div class="header">
-        <img src="images/Logo.jpg" alt="CampusSwap Logo" class="logo" onerror="this.style.display='none'">
-
-        <h1>Campus<span>Swap.</span></h1>
-        <p>THE STUDENT MARKETPLACE &middot; BUY. SELL. SWAP.</p>
-    </div>
-
-    <nav class="navigation" aria-label="Main">
+    <div class="navigation">
         <a href="#home">Home</a>
         <a href="#school">School Supplies</a>
         <a href="#tech">Electronics</a>
         <a href="#clothing">Clothing</a>
         <a href="#sell">Sell an Item</a>
-    </nav>
+    </div>
+
+    <div class="header">
+        <img src="images/Logo.jpg" alt="CampusSwap Logo" class="logo">
+
+        <h1>Campus<span>Swap.</span></h1>
+        <p>THE STUDENT MARKETPLACE</p>
+    </div>
 
     <div class="home" id="home">
+    <div class="home-box">
         <p class="small-title">WELCOME TO CAMPUSSWAP</p>
         <h2>Find it. Buy it.<br>Pass it on.</h2>
 
@@ -39,6 +39,7 @@
 
         <a href="#school" class="button">Explore Items</a>
         <a href="#sell" class="button gold-button">Sell an Item</a>
+    </div>
     </div>
 
     <div class="intro">
@@ -71,7 +72,7 @@
         <div class="scroll-area">
 
             <div class="product-card">
-                <img loading="lazy" src="images/bag.jpg" alt="School Bag">
+                <img src="images/bag.jpg" alt="School Bag">
                 <h3>School Backpack</h3>
                 <p class="condition">Good Condition</p>
                 <h3 class="price">₱450</h3>
@@ -80,7 +81,7 @@
             </div>
 
             <div class="product-card">
-                <img loading="lazy" src="images/calculator.jpg" alt="Calculator">
+                <img src="images/calculator.jpg" alt="Calculator">
                 <h3>Scientific Calculator</h3>
                 <p class="condition">Like New</p>
                 <h3 class="price">₱350</h3>
@@ -89,7 +90,7 @@
             </div>
 
             <div class="product-card">
-                <img loading="lazy" src="images/textbook.jpg" alt="Textbook">
+                <img src="images/textbook.jpg" alt="Textbook">
                 <h3>College Textbook</h3>
                 <p class="condition">Used</p>
                 <h3 class="price">₱200</h3>
@@ -98,7 +99,7 @@
             </div>
 
             <div class="product-card">
-                <img loading="lazy" src="images/notebook.jpg" alt="Notebook">
+                <img src="images/notebook.jpg" alt="Notebook">
                 <h3>Notebook Set</h3>
                 <p class="condition">Brand New</p>
                 <h3 class="price">₱100</h3>
@@ -116,7 +117,7 @@
         <div class="scroll-area">
 
             <div class="product-card">
-                <img loading="lazy" src="images/headphones.jpg" alt="Headphones">
+                <img src="images/headphones.jpg" alt="Headphones">
                 <h3>Wireless Headphones</h3>
                 <p class="condition">Good Condition</p>
                 <h3 class="price">₱600</h3>
@@ -125,7 +126,7 @@
             </div>
 
             <div class="product-card">
-                <img loading="lazy" src="images/mouse.jpg" alt="Computer Mouse">
+                <img src="images/mouse.jpg" alt="Computer Mouse">
                 <h3>Wireless Mouse</h3>
                 <p class="condition">Like New</p>
                 <h3 class="price">₱250</h3>
@@ -134,7 +135,7 @@
             </div>
 
             <div class="product-card">
-                <img loading="lazy" src="images/lamp.jpg" alt="Study Lamp">
+                <img src="images/lamp.jpg" alt="Study Lamp">
                 <h3>Study Lamp</h3>
                 <p class="condition">Good Condition</p>
                 <h3 class="price">₱180</h3>
@@ -143,7 +144,7 @@
             </div>
 
             <div class="product-card">
-                <img loading="lazy" src="images/tumbler.jpg" alt="Water Tumbler">
+                <img src="images/tumbler.jpg" alt="Water Tumbler">
                 <h3>Water Tumbler</h3>
                 <p class="condition">Brand New</p>
                 <h3 class="price">₱150</h3>
@@ -161,7 +162,7 @@
         <div class="scroll-area">
 
             <div class="product-card">
-                <img loading="lazy" src="images/uniform.jpg" alt="School Uniform">
+                <img src="images/uniform.jpg" alt="School Uniform">
                 <h3>School Uniform</h3>
                 <p class="condition">Good Condition</p>
                 <h3 class="price">₱300</h3>
@@ -170,7 +171,7 @@
             </div>
 
             <div class="product-card">
-                <img loading="lazy" src="images/shoes.jpg" alt="Shoes">
+                <img src="images/shoes.jpg" alt="Shoes">
                 <h3>Casual Shoes</h3>
                 <p class="condition">Good Condition</p>
                 <h3 class="price">₱500</h3>
@@ -179,7 +180,7 @@
             </div>
 
             <div class="product-card">
-                <img loading="lazy" src="images/jacket.jpg" alt="Jacket">
+                <img src="images/jacket.jpg" alt="Jacket">
                 <h3>Campus Jacket</h3>
                 <p class="condition">Like New</p>
                 <h3 class="price">₱400</h3>
@@ -188,7 +189,7 @@
             </div>
 
             <div class="product-card">
-                <img loading="lazy" src="images/pencilcase.jpg" alt="Pencil Case">
+                <img src="images/pencilcase.jpg" alt="Pencil Case">
                 <h3>Pencil Case</h3>
                 <p class="condition">Good Condition</p>
                 <h3 class="price">₱80</h3>
@@ -204,12 +205,12 @@
         <p>Turn your unused items into someone else's next favorite find.</p>
 
         <div class="form-box">
-            <form id="sell-form">
-                <label for="item">Item Name</label>
-                <input type="text" id="item" placeholder="Example: School Backpack" required>
+            <form>
+                <label>Item Name</label>
+                <input type="text" placeholder="Example: School Backpack" required>
 
-                <label for="price">Price</label>
-                <input type="text" id="price" inputmode="numeric" placeholder="Example: 450" required>
+                <label>Price</label>
+                <input type="text" placeholder="Example: 450" required>
 
                 <label>Category</label>
                 <select>
@@ -224,7 +225,7 @@
                 <input type="submit" value="Submit Listing">
             </form>
 
-            <p class="demo-note" id="demo-note" aria-live="polite">DEMO FORM ONLY</p>
+            <p class="demo-note">DEMO FORM ONLY</p>
         </div>
     </div>
 
@@ -257,14 +258,6 @@
     <div class="footer">
         <p>© 2026 CampusSwap. Student Marketplace Demo.</p>
     </div>
-
-    <script>
-        document.getElementById("sell-form").addEventListener("submit", function (e) {
-            e.preventDefault();
-            document.getElementById("demo-note").textContent = "Thanks! This is a demo, so nothing was saved.";
-            this.reset();
-        });
-    </script>
 
 </body>
 </html>
