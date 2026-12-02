@@ -1,12 +1,11 @@
+
 /* GENERAL */
-/* Colors from our PPT: Deep Navy #0B2545, Ocean Blue #1D5FA8, Sky Blue #8DB8EB, Ice Blue #EAF2FB, Sunny Yellow #FFC93C */
 body {
     margin: 0;
-    padding: 48px 0 0 0; 
-    background-color: white;
+    padding: 0;
+    background-color: #F7F8FA;
     font-family: "League Spartan", sans-serif;
-    font-size: 17px;
-    color: #0B2545;
+    color: #222222;
 }
 
 h1, h2, h3 {
@@ -14,38 +13,12 @@ h1, h2, h3 {
     font-weight: normal;
 }
 
-/* NAVIGATION (floating) */
-.navigation {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    z-index: 1000;
-    box-sizing: border-box;
-    background-color: white;
-    text-align: center;
-    height: 48px;
-    line-height: 48px;
-    padding: 0px 10px;
-    white-space: nowrap;
-    overflow-x: auto;
-    box-shadow: 0px 3px 8px rgba(11, 37, 69, 0.2);
-}
-
-.navigation a {
-    display: inline-block;
-    color: #0B2545;
-    text-decoration: none;
-    font-weight: bold;
-    margin: 0px 14px;
-}
-
 /* HEADER */
 .header {
-    background-color: #0B2545;
+    background-color: #001F5B;
     color: white;
     text-align: center;
-    padding: 20px 20px 20px 20px;
+    padding: 20px;
     position: relative;
 }
 
@@ -56,128 +29,115 @@ h1, h2, h3 {
     width: 70px;
     height: 70px;
     object-fit: contain;
-    background-color: white;
-    border-radius: 50%;
 }
 
 .header h1 {
-    font-size: 36px;
+    font-size: 35px;
     margin-bottom: 5px;
 }
 
 .header span {
-    color: #FFC93C;
+    color: #F5C542;
 }
 
 .header p {
-    font-size: 12px;
+    font-size: 11px;
     letter-spacing: 3px;
-    color: #8DB8EB;
+}
+
+/* NAVIGATION */
+.navigation {
+    background-color: white;
+    text-align: center;
+    padding: 18px;
+    border-bottom: 1px solid #DDDDDD;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.navigation a {
+    color: #001F5B;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+.navigation a:hover {
+    color: #D6A900;
 }
 
 /* HOME */
 .home {
-    background-color: #0B2545;
-    background-image: url("images/bg-image.jpg");
+    background-color: #001F5B;
+    background-image: linear-gradient(rgba(0, 31, 91, 0.75), rgba(0, 31, 91, 0.75)), url("images/bg-image.jpg");
     background-size: cover;
     background-position: center center;
-    text-align: center;
-    padding: 70px 20px;
-}
-
-.home-box {
-    display: inline-block;
-    background-color: rgba(11, 37, 69, 0.85);
     color: white;
-    max-width: 600px;
-    padding: 30px 35px;
-    border-radius: 20px;
+    text-align: center;
+    padding: 80px 20px;
 }
 
 .small-title {
-    color: #FFC93C;
-    font-size: 13px;
+    color: #F5C542;
+    font-size: 12px;
     letter-spacing: 3px;
 }
 
 .home h2 {
-    font-size: 44px;
+    font-size: 45px;
     margin: 15px;
 }
 
 .home p {
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
 .button {
     display: inline-block;
     background-color: white;
-    color: #0B2545;
+    color: #001F5B;
     text-decoration: none;
-    padding: 13px 26px;
+    padding: 13px 22px;
     margin: 15px 5px;
-    border-radius: 50px;
+    border-radius: 5px;
     font-weight: bold;
 }
 
 .gold-button {
-    background-color: #FFC93C;
+    background-color: #F5C542;
+}
+
+.button:hover {
+    background-color: #DDDDDD;
 }
 
 /* INTRODUCTION */
 .intro {
-    background-color: #EAF2FB;
     text-align: center;
     padding: 45px 20px;
 }
 
 .intro h2 {
-    font-size: 30px;
-}
-
-.value {
-    display: inline-block;
-    vertical-align: top;
-    background-color: white;
-    width: 250px;
-    margin: 12px;
-    text-align: left;
-    border-radius: 12px;
-    overflow: hidden;
-    box-shadow: 0px 4px 10px rgba(29, 95, 168, 0.2);
-}
-
-.value h3 {
-    background-color: #1D5FA8;
-    color: white;
-    font-size: 17px;
-    margin: 0;
-    padding: 14px 18px;
-}
-
-.value p {
-    margin: 0;
-    padding: 15px 18px 20px 18px;
-    line-height: 1.4;
+    color: #001F5B;
 }
 
 /* PRODUCTS */
 .products {
-    padding: 90px 30px 30px 30px;
+    padding: 40px 30px;
 }
 
 .products h2 {
-    font-size: 28px;
-    margin-bottom: 5px;
+    color: #001F5B;
 }
 
 .description {
-    color: #1D5FA8;
+    color: #777777;
     margin-bottom: 25px;
 }
 
 .alternate {
-    background-color: #EAF2FB;
+    background-color: #EEF1F7;
 }
 
 /* PRODUCT ROW */
@@ -197,67 +157,61 @@ h1, h2, h3 {
     width: 220px;
     padding: 12px;
     margin-right: 15px;
-    border-radius: 12px;
-    box-shadow: 0px 4px 10px rgba(29, 95, 168, 0.2);
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
 }
 
 .product-card img {
     width: 220px;
     height: 160px;
     object-fit: cover;
-    border-radius: 8px;
+    border-radius: 5px;
 }
 
 .product-card h3 {
-    font-size: 15px;
+    font-size: 16px;
 }
 
 .product-card p {
-    font-size: 14px;
-    color: #4C6685;
-}
-
-.condition {
-    display: inline-block;
-    background-color: #EAF2FB;
-    color: #1D5FA8 !important;
-    font-weight: bold;
-    font-size: 12px !important;
-    padding: 4px 10px;
-    border-radius: 50px;
+    font-size: 13px;
+    color: #777777;
 }
 
 .price {
-    color: #1D5FA8;
-    font-size: 22px !important;
+    color: #001F5B;
+    font-size: 20px !important;
 }
 
 .seller {
-    border-top: 1px solid #EAF2FB;
+    border-top: 1px solid #EEEEEE;
     padding-top: 10px;
 }
 
 .buy-button {
     display: block;
-    background-color: #0B2545;
+    background-color: #001F5B;
     color: white;
     text-decoration: none;
     text-align: center;
-    font-weight: bold;
     padding: 10px;
-    border-radius: 50px;
+    border-radius: 5px;
     margin-top: 15px;
+}
+
+.buy-button:hover {
+    background-color: #D6A900;
+    color: #001F5B;
 }
 
 /* SELL */
 .sell {
-    background-color: #EAF2FB;
+    background-color: #EEF1F7;
     text-align: center;
-    padding: 90px 20px 50px 20px;
+    padding: 50px 20px;
 }
 
 .sell h2 {
-    font-size: 28px;
+    color: #001F5B;
 }
 
 .form-box {
@@ -266,8 +220,8 @@ h1, h2, h3 {
     padding: 25px;
     margin: 25px auto;
     text-align: left;
-    border-radius: 12px;
-    box-shadow: 0px 4px 10px rgba(29, 95, 168, 0.2);
+    border: 1px solid #DDDDDD;
+    border-radius: 8px;
 }
 
 .form-box label {
@@ -282,11 +236,9 @@ h1, h2, h3 {
     width: 100%;
     padding: 10px;
     margin-top: 7px;
-    border: 2px solid #8DB8EB;
-    border-radius: 6px;
+    border: 1px solid #CCCCCC;
+    border-radius: 4px;
     box-sizing: border-box;
-    font-family: "League Spartan", sans-serif;
-    font-size: 16px;
 }
 
 .form-box textarea {
@@ -294,18 +246,20 @@ h1, h2, h3 {
 }
 
 .form-box input[type="submit"] {
-    margin-top: 20px;
-    background-color: #0B2545;
+    background-color: #001F5B;
     color: white;
     font-weight: bold;
-    border: none;
-    border-radius: 50px;
+}
+
+.form-box input[type="submit"]:hover {
+    background-color: #D6A900;
+    color: #001F5B;
 }
 
 .demo-note {
     text-align: center;
-    color: #6B84A3;
-    font-size: 12px;
+    color: #999999;
+    font-size: 11px;
     margin-top: 20px;
 }
 
@@ -316,66 +270,41 @@ h1, h2, h3 {
 }
 
 .how h2 {
-    font-size: 28px;
+    color: #001F5B;
 }
 
 .step {
     display: inline-block;
     vertical-align: top;
-    background-color: #EAF2FB;
-    width: 220px;
-    margin: 12px;
-    text-align: left;
-    border-radius: 12px;
-    overflow: hidden;
+    background-color: #EEF1F7;
+    width: 200px;
+    padding: 20px;
+    margin: 10px;
+    border-radius: 8px;
 }
 
 .step h3 {
-    background-color: #1D5FA8;
-    color: white;
-    font-size: 17px;
-    margin: 0;
-    padding: 14px 18px;
-}
-
-.step .num {
-    color: #FFC93C;
-    margin-right: 10px;
-}
-
-.step p {
-    margin: 0;
-    padding: 15px 18px 20px 18px;
-    line-height: 1.4;
+    color: #001F5B;
 }
 
 /* CONTACT */
 .contact {
-    background-color: #0B2545;
+    background-color: #001F5B;
     color: white;
     text-align: center;
-    padding: 90px 20px 40px 20px;
-}
-
-.contact p {
-    color: #8DB8EB;
+    padding: 40px 20px;
 }
 
 .contact a {
-    color: #FFC93C;
+    color: #F5C542;
     text-decoration: none;
-    font-weight: bold;
 }
 
 /* FOOTER */
 .footer {
-    background-color: #071A33;
-    color: #8DB8EB;
+    background-color: #001638;
+    color: white;
     text-align: center;
     padding: 15px;
     font-size: 12px;
-}
-
-.footer p {
-    margin: 0;
 }
