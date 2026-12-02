@@ -64,16 +64,11 @@ body {
 
 /* HOME */
 .home {
-    background-color: #001F5B;
-    color: white;
-    text-align: center;
-    padding: 80px 20px;
-}
-
-.small-title {
-    color: #F5C542;
-    font-size: 12px;
-    letter-spacing: 3px;
+    background:
+    linear-gradient(rgba(0, 31, 92, 0.75), rgba(0, 31, 92, 0.75)),
+    url("images/bg-image.jpg");
+    background-size: cover;
+    background-position: center;
 }
 
 .home h2 {
