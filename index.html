@@ -5,16 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="description" content="CampusSwap: buy, sell, and swap pre-loved items with fellow students.">
     <title>CampusSwap | NU Marketplace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@400;500;600;700&family=Rubik+One&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="campusswap.css">
 </head>
 
 <body>
 
     <div class="header">
-        <img src="images/LOGO%20trans.png" alt="CampusSwap Logo">
+        <img src="images/Logo.jpg" alt="CampusSwap Logo" class="logo" onerror="this.style.display='none'">
 
         <h1>Campus<span>Swap.</span></h1>
-        <p>THE STUDENT MARKETPLACE</p>
+        <p>THE STUDENT MARKETPLACE &middot; BUY. SELL. SWAP.</p>
     </div>
 
     <nav class="navigation" aria-label="Main">
@@ -44,6 +47,21 @@
             Discover affordable school essentials, gadgets, clothes,
             and more from fellow students.
         </p>
+
+        <div class="values">
+            <div class="value">
+                <h3>Affordable</h3>
+                <p>Students save money by buying and exchanging pre-loved school essentials.</p>
+            </div>
+            <div class="value">
+                <h3>Sustainable</h3>
+                <p>We extend the life of school items and reduce waste on campus.</p>
+            </div>
+            <div class="value">
+                <h3>Community-Driven</h3>
+                <p>Built by students, for students, strengthening connections and helping each other out.</p>
+            </div>
+        </div>
     </div>
 
     <div class="products" id="school">
@@ -55,7 +73,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/bag.jpg" alt="School Bag">
                 <h3>School Backpack</h3>
-                <p>Good Condition</p>
+                <p class="condition">Good Condition</p>
                 <h3 class="price">₱450</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -64,7 +82,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/calculator.jpg" alt="Calculator">
                 <h3>Scientific Calculator</h3>
-                <p>Like New</p>
+                <p class="condition">Like New</p>
                 <h3 class="price">₱350</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -73,7 +91,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/textbook.jpg" alt="Textbook">
                 <h3>College Textbook</h3>
-                <p>Used</p>
+                <p class="condition">Used</p>
                 <h3 class="price">₱200</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -82,7 +100,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/notebook.jpg" alt="Notebook">
                 <h3>Notebook Set</h3>
-                <p>Brand New</p>
+                <p class="condition">Brand New</p>
                 <h3 class="price">₱100</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -100,7 +118,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/headphones.jpg" alt="Headphones">
                 <h3>Wireless Headphones</h3>
-                <p>Good Condition</p>
+                <p class="condition">Good Condition</p>
                 <h3 class="price">₱600</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -109,7 +127,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/mouse.jpg" alt="Computer Mouse">
                 <h3>Wireless Mouse</h3>
-                <p>Like New</p>
+                <p class="condition">Like New</p>
                 <h3 class="price">₱250</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -118,7 +136,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/lamp.jpg" alt="Study Lamp">
                 <h3>Study Lamp</h3>
-                <p>Good Condition</p>
+                <p class="condition">Good Condition</p>
                 <h3 class="price">₱180</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -127,7 +145,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/tumbler.jpg" alt="Water Tumbler">
                 <h3>Water Tumbler</h3>
-                <p>Brand New</p>
+                <p class="condition">Brand New</p>
                 <h3 class="price">₱150</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -145,7 +163,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/uniform.jpg" alt="School Uniform">
                 <h3>School Uniform</h3>
-                <p>Good Condition</p>
+                <p class="condition">Good Condition</p>
                 <h3 class="price">₱300</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -154,7 +172,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/shoes.jpg" alt="Shoes">
                 <h3>Casual Shoes</h3>
-                <p>Good Condition</p>
+                <p class="condition">Good Condition</p>
                 <h3 class="price">₱500</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -163,7 +181,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/jacket.jpg" alt="Jacket">
                 <h3>Campus Jacket</h3>
-                <p>Like New</p>
+                <p class="condition">Like New</p>
                 <h3 class="price">₱400</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -172,7 +190,7 @@
             <div class="product-card">
                 <img loading="lazy" src="images/pencilcase.jpg" alt="Pencil Case">
                 <h3>Pencil Case</h3>
-                <p>Good Condition</p>
+                <p class="condition">Good Condition</p>
                 <h3 class="price">₱80</h3>
                 <p class="seller">Seller: NU Student</p>
                 <a href="#contact" class="buy-button">View Item</a>
@@ -214,17 +232,17 @@
         <h2>How It Works</h2>
 
         <div class="step">
-            <h3>01. Browse</h3>
+            <h3><span class="num">01</span>Browse</h3>
             <p>Find items posted by students.</p>
         </div>
 
         <div class="step">
-            <h3>02. Connect</h3>
+            <h3><span class="num">02</span>Connect</h3>
             <p>Get in touch with the seller.</p>
         </div>
 
         <div class="step">
-            <h3>03. Exchange</h3>
+            <h3><span class="num">03</span>Exchange</h3>
             <p>Buy, sell, or swap your items.</p>
         </div>
     </div>
