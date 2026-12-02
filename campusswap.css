@@ -2,7 +2,7 @@
 /* Colors from our PPT: Deep Navy #0B2545, Ocean Blue #1D5FA8, Sky Blue #8DB8EB, Ice Blue #EAF2FB, Sunny Yellow #FFC93C */
 body {
     margin: 0;
-    padding: 0;
+    padding: 48px 0 0 0; 
     background-color: white;
     font-family: "League Spartan", sans-serif;
     font-size: 17px;
@@ -45,13 +45,13 @@ h1, h2, h3 {
     background-color: #0B2545;
     color: white;
     text-align: center;
-    padding: 68px 20px 20px 20px;
+    padding: 20px 20px 20px 20px;
     position: relative;
 }
 
 .header img {
     position: absolute;
-    top: 73px;
+    top: 25px;
     left: 25px;
     width: 70px;
     height: 70px;
