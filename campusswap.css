@@ -69,7 +69,7 @@ h1, h2, h3 {
 /* HOME */
 .home {
     background-color: #001F5B;
-    background-image: linear-gradient(rgba(0, 31, 91, 0.75), rgba(0, 31, 91, 0.75)), url("images/bg-image.jpg");
+    background-image: url("images/bg-image.jpg");
     background-size: cover;
     background-position: center center;
     color: white;
